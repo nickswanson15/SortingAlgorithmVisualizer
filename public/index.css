@@ -9,14 +9,14 @@
 
 body {
   display: flex;
-  height: 100vh;
+  min-height: 100vh;
   width: 100%;
   background: linear-gradient(90deg, #edc0bf 0,#c4caef 60%);
 }
 
 header {
   margin: auto;
-  height: 90vh;
+  min-height: 90vh;
   width: 90%;
   background: rgba(255, 255, 255, 0.1);
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
@@ -74,11 +74,15 @@ header .navbar {
 }
 
  header .text-content {
-   margin: 150px 20%;
+   margin: clamp(36px, 12vh, 145px) 10%;
+   max-width: 600px;
  }
 
-.text-content h2 {
-  font-size: 60px;
+.text-content h1 {
+  font-size: clamp(32px, 6.4vw, 82px);
+  text-transform: uppercase;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
   font-weight: 600;
   -webkit-animation: fadein 2s;
           animation: fadein 2s;
@@ -87,4 +91,15 @@ header .navbar {
 @-webkit-keyframes fadein {
   from { opacity: 0; }
   to   { opacity: 1; }
+}
+.text-content p { margin-top: 24px; line-height: 1.6; font-size: clamp(16px, 1.7vw, 19px); }
+.text-content .credit { font-size: 15px; }
+.credit a { color: #202553; text-underline-offset: 3px; }
+.navbar a:hover { text-decoration: underline; }
+@media(max-width:960px) {
+  header .navbar { flex-direction: column; padding: 24px 12px; gap: 18px; }
+  .navbar .menu { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 6px; width: 100%; }
+  .navbar .menu li { margin: 0; text-align: center; }
+  .navbar .menu a { font-size: clamp(12px,3.5vw,16px); }
+  header .text-content { margin: 7vh 7%; }
 }

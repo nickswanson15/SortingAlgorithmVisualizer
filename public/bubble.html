@@ -3,14 +3,17 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="icon" href="icon.ico" type="image/icon type">
-        <link rel="stylesheet" href="/sort.css">
-        <title>Bubble Sort</title>
+        <link rel="icon" href="icon.ico" type="image/x-icon">
+        <link rel="stylesheet" href="./sort.css">
+        <title>Bubble Sort | Nick Swanson</title>
+        <meta name="author" content="Nick Swanson">
+        <meta name="description" content="Bubble Sort by Nick Swanson. Compare neighboring bars. After each pass, the largest remaining value reaches its final place.">
+        <link rel="canonical" href="https://nickswanson15.github.io/SortingAlgorithmVisualizer/public/bubble.html">
     </head>
 <body>
     <header>
         <nav class="navbar">
-            <div class="home"><a href="/index.html">HOME</a></div>
+            <div class="home"><a href="./index.html">HOME</a></div>
             <div class="slide">
                 <div class="size">
                     <label for="arraySizeInput">SIZE:</label><input id="arraySizeInput" type="range" name="arraySizeInput"
@@ -30,7 +33,12 @@
                 </div>
             </div>
         </nav>
-        <div id="container"></div>
+        <div class="caption">
+            <h1>Bubble Sort</h1>
+            <p>Compare neighboring bars. After each pass, the largest remaining value reaches its final place.</p>
+        </div>
+        <div id="container" role="img" aria-label="A set of vertical bars showing bubble sort"></div>
+        <p class="byline"><a href="./">All algorithms</a> &nbsp;·&nbsp; <a href="https://nickswanson15.github.io/projects/sorting/">Implementation notes by Nick Swanson</a></p>
     </header>
     <script src="bubble.js"></script>
 </body>
